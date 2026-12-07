@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Nido</title>
+<meta name="description" content="Política de privacidad de Nido, la agenda familiar para Android.">
+<meta name="robots" content="index, follow">
+<style>
+  :root {
+    --paper: #faf6ee;
+    --card: #ffffff;
+    --ink: #2b2a26;
+    --muted: #6b675e;
+    --line: #e6ded0;
+    --accent: #c0552f;
+    --accent-soft: #f6e6dd;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  header {
+    border-bottom: 3px solid var(--ink);
+    background: var(--paper);
+    padding: 28px 20px 22px;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    letter-spacing: -.02em;
+    font-size: 22px;
+  }
+  .mark {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    display: grid;
+    place-items: center;
+    font-size: 15px;
+    font-weight: 800;
+  }
+  h1 {
+    margin: 18px 0 6px;
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.15;
+    letter-spacing: -.03em;
+  }
+  .meta { color: var(--muted); font-size: 15px; margin: 0; }
+  main { padding: 34px 20px 64px; }
+  section { margin: 0 0 30px; }
+  h2 {
+    font-size: 21px;
+    line-height: 1.25;
+    margin: 34px 0 10px;
+    letter-spacing: -.01em;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+  h3 { font-size: 17px; margin: 20px 0 6px; }
+  p, li { max-width: 72ch; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--accent);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+  }
+  .box p:last-child, .box ul:last-child { margin-bottom: 0; }
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 0 0 30px;
+  }
+  .toc p { margin: 0 0 8px; font-weight: 700; font-size: 15px; }
+  .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 15px; }
+  .toc li { margin: 3px 0; break-inside: avoid; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15.5px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+  th { background: var(--accent-soft); font-weight: 700; }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 20px 48px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .en { font-size: 15px; color: var(--muted); }
+  @media (max-width: 620px) {
+    .toc ol { columns: 1; }
+    body { font-size: 16px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .toc { break-inside: avoid; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="brand"><span class="mark" aria-hidden="true">N</span> Nido</span>
+    <h1>Política de privacidad</h1>
+    <p class="meta">Aplicación Android «Nido» · Última actualización: 7 de diciembre de 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="box">
+    <p><strong>Resumen rápido.</strong> Nido es una agenda familiar. Guardamos únicamente los datos que tú y tu familia introducís (cuenta, hijos, recordatorios, fichas médicas y escolares, medicación y avisos) para que la app funcione. No vendemos datos, no mostramos publicidad, no hacemos perfilado comercial y no accedemos a tus contactos, ubicación, micrófono ni SMS. Puedes pedir la eliminación de tu cuenta y de tus datos escribiendo a <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a>.</p>
+  </div>
+
+  <nav class="toc" aria-label="Índice">
+    <p>Contenido</p>
+    <ol>
+      <li><a href="#responsable">Responsable del tratamiento</a></li>
+      <li><a href="#datos">Datos que tratamos</a></li>
+      <li><a href="#finalidad">Para qué y con qué base legal</a></li>
+      <li><a href="#menores">Datos de menores</a></li>
+      <li><a href="#terceros">Con quién compartimos</a></li>
+      <li><a href="#transferencias">Transferencias internacionales</a></li>
+      <li><a href="#conservacion">Cuánto tiempo los guardamos</a></li>
+      <li><a href="#seguridad">Seguridad</a></li>
+      <li><a href="#derechos">Tus derechos</a></li>
+      <li><a href="#baja">Eliminar tu cuenta</a></li>
+      <li><a href="#permisos">Permisos del dispositivo</a></li>
+      <li><a href="#cambios">Cambios en esta política</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ol>
+  </nav>
+
+  <section id="responsable">
+    <h2>1. Responsable del tratamiento</h2>
+    <p>El responsable del tratamiento de los datos personales recogidos por la aplicación <strong>Nido</strong> es:</p>
+    <ul>
+      <li><strong>Cristian Luque Núñez</strong> (desarrollador de Nido)</li>
+      <li>Correo de contacto y privacidad: <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a></li>
+      <li>Ámbito: España / Unión Europea</li>
+    </ul>
+    <p>Nido es una aplicación para Android distribuida a través de Google Play. Esta política se aplica a la aplicación y a los servicios en la nube que la sustentan.</p>
+  </section>
+
+  <section id="datos">
+    <h2>2. Datos que tratamos</h2>
+    <p>Solo tratamos los datos necesarios para prestar el servicio de agenda familiar. Los introduces tú o los adultos de tu familia; la app no los obtiene de terceros ni los deduce automáticamente.</p>
+
+    <h3>2.1. Cuenta y acceso</h3>
+    <ul>
+      <li><strong>Correo electrónico</strong> y <strong>contraseña</strong> (almacenada de forma cifrada por el proveedor de autenticación; Nido nunca la ve en claro).</li>
+      <li>Si eliges <strong>Continuar con Google</strong>: nombre, correo electrónico e identificador de tu cuenta de Google.</li>
+      <li><strong>Nombre visible</strong> y <strong>relación</strong> familiar que elijas (mamá, papá, abuela, abuelo, tutor u otro).</li>
+      <li><strong>Rol</strong> dentro de la familia (administrador, adulto o cuidador) e invitaciones pendientes (correo del invitado, código y fecha de caducidad).</li>
+    </ul>
+
+    <h3>2.2. Hijos y fichas</h3>
+    <ul>
+      <li><strong>Datos de identificación del hijo:</strong> nombre, apodo, fecha de nacimiento, color y <strong>foto</strong> si decides añadirla (se guarda en un almacenamiento privado con acceso mediante enlaces firmados temporales).</li>
+      <li><strong>Ficha médica:</strong> alergias, medicación, grupo sanguíneo, pediatra, tarjeta sanitaria y notas. Puede incluir <strong>datos de salud</strong>, que son categoría especial.</li>
+      <li><strong>Ficha escolar:</strong> colegio, clase o grupo, tutor, teléfonos de contacto y horario.</li>
+      <li><strong>Calendario escolar</strong> (festivos y notas), <strong>pausas de rutina</strong> y <strong>plantillas</strong> de recordatorios.</li>
+      <li><strong>Documentos</strong> que decidas adjuntar a la ficha, en las versiones en que esta función esté disponible.</li>
+    </ul>
+
+    <h3>2.3. Recordatorios, tareas y medicación</h3>
+    <ul>
+      <li>Título, notas, fecha y hora, zona horaria, duración, prioridad, categoría, estado, repetición, tiempo de desplazamiento y si dura todo el día.</li>
+      <li>Hijos y adultos responsables asignados, y elementos de lista de comprobación.</li>
+      <li><strong>Planes de medicación:</strong> nombre, dosis y pauta (cada cuántas horas).</li>
+    </ul>
+
+    <h3>2.4. Notificaciones y dispositivo</h3>
+    <ul>
+      <li><strong>Token de notificaciones push</strong> del dispositivo, plataforma (Android/iOS) y tus preferencias de avisos (canales, horas de silencio, resumen diario).</li>
+      <li><strong>Zona horaria</strong> del dispositivo, para programar los avisos a la hora correcta.</li>
+    </ul>
+
+    <h3>2.5. Datos técnicos</h3>
+    <ul>
+      <li>Dirección IP y registros técnicos del servidor (fecha, petición, errores) generados por el proveedor de infraestructura para seguridad y diagnóstico.</li>
+    </ul>
+
+    <h3>2.6. Lo que NO recogemos</h3>
+    <ul>
+      <li>No accedemos a tus contactos, agenda del sistema, ubicación, micrófono, cámara en segundo plano ni SMS.</li>
+      <li>No usamos publicidad, analítica publicitaria, rastreadores de terceros ni perfilado comercial.</li>
+      <li>No vendemos ni alquilamos datos personales.</li>
+      <li>No creamos cuentas para menores de edad.</li>
+    </ul>
+  </section>
+
+  <section id="finalidad">
+    <h2>3. Para qué y con qué base legal</h2>
+    <table>
+      <thead><tr><th>Finalidad</th><th>Base legal (RGPD)</th></tr></thead>
+      <tbody>
+        <tr><td>Crear y gestionar tu cuenta, tu familia y la sincronización entre dispositivos.</td><td>Ejecución de un contrato (art. 6.1.b).</td></tr>
+        <tr><td>Guardar y mostrar fichas médicas y escolares, medicación y documentos de los hijos.</td><td>Consentimiento explícito del progenitor o tutor (art. 6.1.a y art. 9.2.a), otorgado al introducir esos datos.</td></tr>
+        <tr><td>Enviar avisos y notificaciones que tú configuras.</td><td>Ejecución del contrato y consentimiento para las notificaciones del sistema.</td></tr>
+        <tr><td>Mantener la seguridad, prevenir abusos y diagnosticar errores.</td><td>Interés legítimo (art. 6.1.f).</td></tr>
+        <tr><td>Atender tus derechos y obligaciones legales.</td><td>Obligación legal (art. 6.1.c).</td></tr>
+      </tbody>
+    </table>
+    <p>No tomamos decisiones automatizadas con efectos jurídicos sobre ti ni elaboramos perfiles comerciales.</p>
+  </section>
+
+  <section id="menores">
+    <h2>4. Datos de menores</h2>
+    <p>Nido está dirigida a <strong>adultos</strong> que organizan la vida familiar. La aplicación no está dirigida a menores ni permite que creen su propia cuenta.</p>
+    <p>Los datos de los hijos (incluidos los de salud) los introducen sus padres, madres o tutores legales, que declaran tener la patria potestad o tutela y otorgan el consentimiento para su tratamiento con la finalidad de organizar la agenda y la información médica y escolar del menor.</p>
+    <p>Si detectas que se han introducido datos de un menor sin autorización, escríbenos y los eliminaremos.</p>
+  </section>
+
+  <section id="terceros">
+    <h2>5. Con quién compartimos</h2>
+    <p>No cedemos datos a terceros con fines comerciales. Usamos proveedores que actúan como <strong>encargados del tratamiento</strong>, solo para prestar el servicio:</p>
+    <table>
+      <thead><tr><th>Proveedor</th><th>Para qué</th><th>Dónde</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Supabase</strong> (base de datos PostgreSQL, autenticación y almacenamiento de archivos)</td><td>Alojar la cuenta, las familias, las fichas, los recordatorios, los documentos y las fotos.</td><td>Unión Europea</td></tr>
+        <tr><td><strong>Google</strong> (Firebase Cloud Messaging)</td><td>Entregar las notificaciones push al dispositivo.</td><td>EE. UU. / UE, con garantías contractuales</td></tr>
+        <tr><td><strong>Google</strong> (inicio de sesión con Google, opcional)</td><td>Autenticarte con tu cuenta de Google si lo eliges.</td><td>EE. UU. / UE, con garantías contractuales</td></tr>
+      </tbody>
+    </table>
+    <p>También podremos comunicar datos si una ley o una autoridad competente nos lo exige.</p>
+    <p>Dentro de tu familia, los adultos que tú invites pueden ver y editar la información compartida de la familia. Las fichas médicas y los documentos están reservados a los roles de administrador y adulto; el rol de cuidador no accede a ellos.</p>
+  </section>
+
+  <section id="transferencias">
+    <h2>6. Transferencias internacionales</h2>
+    <p>Los datos principales se alojan en la <strong>Unión Europea</strong>. Cuando un proveedor implicado esté fuera del Espacio Económico Europeo (por ejemplo, Google en EE. UU.), la transferencia se ampara en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo aprobadas por la Comisión Europea, junto con medidas técnicas y organizativas adicionales.</p>
+  </section>
+
+  <section id="conservacion">
+    <h2>7. Cuánto tiempo los guardamos</h2>
+    <ul>
+      <li><strong>Mientras tu cuenta esté activa:</strong> conservamos los datos para que el servicio funcione.</li>
+      <li><strong>Tras solicitar la baja:</strong> eliminamos tu cuenta y los datos personales asociados en un plazo máximo de <strong>30 días</strong>.</li>
+      <li><strong>Copias de seguridad:</strong> pueden conservarse hasta <strong>30 días</strong> adicionales hasta su rotación.</li>
+      <li><strong>Registros técnicos:</strong> hasta <strong>90 días</strong>, salvo que deban conservarse para investigar un incidente o por obligación legal.</li>
+      <li><strong>Datos en el dispositivo:</strong> se guardan en la base de datos local de la app y se borran al desinstalarla.</li>
+    </ul>
+    <p>Algunos datos compartidos con otros adultos de la familia (por ejemplo, un recordatorio creado por otra persona) pueden seguir siendo visibles para ellos tras tu baja, porque pertenecen a la familia y no a tu cuenta individual.</p>
+  </section>
+
+  <section id="seguridad">
+    <h2>8. Seguridad</h2>
+    <ul>
+      <li>Todas las comunicaciones con el servidor usan <strong>HTTPS/TLS</strong>.</li>
+      <li>La base de datos aplica <strong>seguridad a nivel de fila (RLS)</strong>: cada usuario solo ve los datos de sus familias.</li>
+      <li>Las fichas médicas y los documentos están restringidos por rol.</li>
+      <li>Las fotos se guardan en un almacenamiento privado y se sirven mediante <strong>enlaces firmados temporales</strong>.</li>
+      <li>El proveedor cifra los datos en reposo y limita el acceso operativo.</li>
+      <li>La base local del dispositivo es privada de la aplicación.</li>
+    </ul>
+    <p>Ningún sistema es 100 % infalible, pero aplicamos medidas razonables y revisamos los permisos de acceso de forma periódica.</p>
+  </section>
+
+  <section id="derechos">
+    <h2>9. Tus derechos</h2>
+    <p>Puedes ejercer los siguientes derechos:</p>
+    <ul>
+      <li><strong>Acceso</strong> a los datos que tenemos sobre ti.</li>
+      <li><strong>Rectificación</strong> de los datos inexactos (la mayoría puedes editarlos directamente en la app).</li>
+      <li><strong>Supresión</strong> («derecho al olvido»).</li>
+      <li><strong>Limitación</strong> y <strong>oposición</strong> al tratamiento.</li>
+      <li><strong>Portabilidad</strong> de los datos que nos facilitaste.</li>
+      <li><strong>Retirar el consentimiento</strong> en cualquier momento, sin que afecte al tratamiento previo.</li>
+    </ul>
+    <p>Para ejercerlos, escribe a <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a> indicando qué derecho deseas ejercer. Responderemos en el plazo máximo de un mes.</p>
+    <p>Si consideras que no hemos atendido correctamente tu solicitud, puedes reclamar ante la <strong>Agencia Española de Protección de Datos</strong> (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>), C/ Jorge Juan 6, 28001 Madrid.</p>
+  </section>
+
+  <section id="baja">
+    <h2>10. Eliminar tu cuenta y tus datos</h2>
+    <div class="box">
+      <p><strong>Cómo pedir la eliminación:</strong> envía un correo desde la dirección con la que te registraste a <a href="mailto:desarrollo@cristianluque.com?subject=Baja%20Nido">desarrollo@cristianluque.com</a> con el asunto <strong>«Baja Nido»</strong>. Eliminaremos tu cuenta y tus datos personales en un plazo máximo de 30 días y te lo confirmaremos por correo.</p>
+    </div>
+    <p>También puedes salir de una familia desde la propia app y cerrar sesión. Desinstalar la aplicación borra los datos guardados en el dispositivo, pero no la cuenta en el servidor: para eliminarla del todo usa el correo indicado.</p>
+    <p>Si eres el único adulto de la familia, la eliminación de la cuenta conlleva la eliminación de la familia y de los datos de los hijos asociados. Si hay más adultos, los datos compartidos pueden permanecer bajo su responsabilidad.</p>
+  </section>
+
+  <section id="permisos">
+    <h2>11. Permisos del dispositivo</h2>
+    <ul>
+      <li><strong>Internet y estado de red:</strong> sincronizar con el servidor.</li>
+      <li><strong>Notificaciones:</strong> mostrar los avisos que configuras.</li>
+      <li><strong>Alarmas exactas y arranque del dispositivo:</strong> programar recordatorios a la hora exacta y reprogramarlos tras reiniciar el móvil.</li>
+      <li><strong>Vibración y mantenimiento activo:</strong> avisos y sincronización en segundo plano.</li>
+      <li><strong>Cámara y galería:</strong> solo cuando eliges una foto para la ficha de un hijo.</li>
+    </ul>
+    <p>Puedes revocar estos permisos desde los ajustes de Android; algunas funciones dejarán de estar disponibles.</p>
+  </section>
+
+  <section id="cambios">
+    <h2>12. Cambios en esta política</h2>
+    <p>Podemos actualizar esta política para reflejar cambios en la aplicación o en la normativa. Publicaremos la versión vigente en esta misma página con la fecha de actualización. Si el cambio es relevante, lo avisaremos dentro de la aplicación.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>13. Contacto</h2>
+    <p>Para cualquier duda sobre privacidad o sobre el tratamiento de tus datos:</p>
+    <p><strong>Cristian Luque Núñez</strong><br>
+    <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a></p>
+  </section>
+
+  <section id="english" class="en">
+    <h2>English summary</h2>
+    <p>Nido is a family planner for Android. We process only the data you and your family enter (account, children profiles, reminders, medical and school information, medication and notifications) to provide the service. Health data of minors is provided with parental consent. Data is hosted in the EU (Supabase); push notifications and optional Google sign-in use Google services with appropriate safeguards. We do not sell data, show ads, or use advertising trackers. You can request access, rectification, erasure or portability, and delete your account, by emailing <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a>. Full details are in the Spanish version above.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Nido · Política de privacidad · Última actualización: 7 de diciembre de 2026</p>
+  </div>
+</footer>
+</body>
+</html>
