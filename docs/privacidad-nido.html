@@ -124,7 +124,7 @@
 <main class="wrap">
 
   <div class="box">
-    <p><strong>Resumen rápido.</strong> Nido es una agenda familiar. Guardamos únicamente los datos que tú y tu familia introducís (cuenta, hijos, recordatorios, ficha escolar y avisos) para que la app funcione. Mostramos anuncios a través de Google AdMob, que puede usar el identificador de publicidad del dispositivo según tu consentimiento; nunca usamos los datos de tus hijos ni la agenda para personalizar anuncios. No vendemos datos, no hacemos perfilado comercial propio y no accedemos a tus contactos, ubicación precisa, micrófono ni SMS. Puedes pedir la eliminación de tu cuenta y de tus datos escribiendo a <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a>.</p>
+    <p><strong>Resumen rápido.</strong> Nido es una agenda familiar. Guardamos únicamente los datos que tú y tu familia introducís (cuenta, hijos, recordatorios, ficha escolar y avisos) para que la app funcione. Mostramos anuncios a través de Google AdMob en pestañas secundarias de adultos, que puede usar el identificador de publicidad del dispositivo según tu consentimiento; puedes quitarlos con una compra única de 0,99 € (el pago lo gestiona Google Play). Nunca usamos los datos de tus hijos ni la agenda para personalizar anuncios. No vendemos datos, no hacemos perfilado comercial propio y no accedemos a tus contactos, ubicación precisa, micrófono ni SMS. Puedes pedir la eliminación de tu cuenta y de tus datos escribiendo a <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a>.</p>
   </div>
 
   <nav class="toc" aria-label="Índice">
@@ -196,13 +196,19 @@
 
     <h3>2.6. Publicidad</h3>
     <ul>
-      <li>Mostramos anuncios con <strong>Google AdMob</strong> en la pantalla principal para adultos. Para servir y medir los anuncios, el SDK de Google puede tratar el <strong>identificador de publicidad</strong> de Android, la dirección IP, datos técnicos del dispositivo (modelo, sistema, idioma y versión de la app) e interacciones con el anuncio.</li>
-      <li>Antes de inicializar el SDK pedimos tu consentimiento con la plataforma de consentimiento de Google (UMP). Puedes cambiar o retirar ese consentimiento en <em>Ajustes → Opciones de privacidad</em> cuando el formulario de Google lo requiera; si no hay consentimiento, el banner no se muestra.</li>
+      <li>Mostramos anuncios con <strong>Google AdMob</strong> en las pestañas secundarias para adultos: un banner en «Próximos», «Hijos» y «Familia», y un anuncio nativo avanzado al final de la lista de «Próximos». Para servir y medir los anuncios, el SDK de Google puede tratar el <strong>identificador de publicidad</strong> de Android, la dirección IP, datos técnicos del dispositivo (modelo, sistema, idioma y versión de la app) e interacciones con el anuncio.</li>
+      <li>Antes de inicializar el SDK pedimos tu consentimiento con la plataforma de consentimiento de Google (UMP). Puedes cambiar o retirar ese consentimiento en <em>Ajustes → Opciones de privacidad</em> cuando el formulario de Google lo requiera; si no hay consentimiento o si compras Nido sin anuncios, no se muestran anuncios.</li>
       <li>No enviamos a Google AdMob los datos de tus hijos, la ficha escolar, los recordatorios ni las notas. Los anuncios no se personalizan con esos datos.</li>
-      <li>No hay anuncios en el espacio del hijo.</li>
+      <li>No hay anuncios en «Hoy» ni en el espacio del hijo.</li>
     </ul>
 
-    <h3>2.7. Lo que NO recogemos</h3>
+    <h3>2.7. Compras</h3>
+    <ul>
+      <li>La compra única «Quitar anuncios» se procesa íntegramente en <strong>Google Play</strong>. Nido no recibe ni almacena los datos de tu tarjeta o medio de pago.</li>
+      <li>Para recordar que la compra está activa y no volver a mostrarte anuncios, Nido guarda en tu dispositivo una marca local (sí/no) y la comprueba con Google Play al arrancar o al pulsar «Restaurar compra».</li>
+    </ul>
+
+    <h3>2.8. Lo que NO recogemos</h3>
     <ul>
       <li>No accedemos a tus contactos, agenda del sistema, ubicación precisa, micrófono, cámara en segundo plano ni SMS.</li>
       <li>Aparte del SDK de anuncios de Google AdMob descrito arriba, no integramos rastreadores publicitarios ni herramientas de analítica.</li>
@@ -220,6 +226,7 @@
         <tr><td>Guardar y mostrar la ficha escolar y los documentos de los hijos.</td><td>Ejecución de un contrato (art. 6.1.b).</td></tr>
         <tr><td>Enviar avisos y notificaciones que tú configuras.</td><td>Ejecución del contrato y consentimiento para las notificaciones del sistema.</td></tr>
         <tr><td>Mostrar anuncios y medir su rendimiento mediante Google AdMob.</td><td>Consentimiento (art. 6.1.a) para el identificador de publicidad y los anuncios personalizados; interés legítimo (art. 6.1.f) para los anuncios no personalizados y la seguridad del servicio.</td></tr>
+        <tr><td>Gestionar la compra única «Quitar anuncios» y recordar que está activa.</td><td>Ejecución del contrato (art. 6.1.b); el pago lo trata Google Play con su propia información de privacidad.</td></tr>
         <tr><td>Mantener la seguridad, prevenir abusos y diagnosticar errores.</td><td>Interés legítimo (art. 6.1.f).</td></tr>
         <tr><td>Atender tus derechos y obligaciones legales.</td><td>Obligación legal (art. 6.1.c).</td></tr>
       </tbody>
@@ -244,6 +251,7 @@
         <tr><td><strong>Google</strong> (Firebase Cloud Messaging)</td><td>Entregar las notificaciones push al dispositivo.</td><td>EE. UU. / UE, con garantías contractuales</td></tr>
         <tr><td><strong>Google</strong> (inicio de sesión con Google, opcional)</td><td>Autenticarte con tu cuenta de Google si lo eliges.</td><td>EE. UU. / UE, con garantías contractuales</td></tr>
         <tr><td><strong>Google</strong> (AdMob y plataforma de consentimiento UMP)</td><td>Mostrar y medir anuncios y gestionar tu consentimiento publicitario; puede tratar el identificador de publicidad y datos técnicos del dispositivo.</td><td>EE. UU. / UE, con garantías contractuales</td></tr>
+        <tr><td><strong>Google Play</strong> (facturación)</td><td>Procesar la compra única «Quitar anuncios» y confirmar tu titularidad. Nido no recibe los datos de tu medio de pago.</td><td>EE. UU. / UE, con garantías contractuales</td></tr>
       </tbody>
     </table>
     <p>También podremos comunicar datos si una ley o una autoridad competente nos lo exige.</p>
@@ -331,7 +339,7 @@
 
   <section id="english" class="en">
     <h2>English summary</h2>
-    <p>Nido is a family planner for Android. We process only the data you and your family enter (account, children profiles, reminders, school information and notifications) to provide the service. Data is hosted in the EU (Supabase); push notifications, optional Google sign-in and ads use Google services with appropriate safeguards. Ads are served through Google AdMob, which may process the Android advertising ID and technical device data according to your consent (managed through Google's UMP consent form and available under Settings → Privacy options when required). We never use children's data or your reminders to personalize ads, we do not sell data, and we do not use other advertising trackers or analytics. You can request access, rectification, erasure or portability, and delete your account, by emailing <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a>. Full details are in the Spanish version above.</p>
+    <p>Nido is a family planner for Android. We process only the data you and your family enter (account, children profiles, reminders, school information and notifications) to provide the service. Data is hosted in the EU (Supabase); push notifications, optional Google sign-in and ads use Google services with appropriate safeguards. Ads are served through Google AdMob (a banner on secondary adult tabs and a native advanced ad at the end of the “Upcoming” list), which may process the Android advertising ID and technical device data according to your consent (managed through Google's UMP consent form and available under Settings → Privacy options when required). An optional one-time purchase of €0.99 removes ads; payment is processed entirely by Google Play and the app only stores a local flag on the device plus the Google Play purchase status. We never use children's data or your reminders to personalize ads, we do not sell data, and we do not use other advertising trackers or analytics. You can request access, rectification, erasure or portability, and delete your account, by emailing <a href="mailto:desarrollo@cristianluque.com">desarrollo@cristianluque.com</a>. Full details are in the Spanish version above.</p>
   </section>
 
 </main>
